@@ -751,34 +751,26 @@
 </style>
 <style>
   .hero-illus-wrap {
-    margin: 14px auto 8px;
-    width: 196px;
-    border-radius: 24px;
-    background: #ffffff;
-    padding: 8px 8px 4px;
-    border: 1.5px solid var(--border);
-    box-shadow: 0 8px 20px rgba(49, 32, 16, 0.08);
-    overflow: hidden;
+    margin: 10px auto 4px;
+    width: 210px;
   }
   .hero-illus-wrap img {
     width: 100%;
     height: auto;
     display: block;
-    border-radius: 16px;
+    -webkit-mask-image: linear-gradient(to bottom, #000 76%, transparent 100%);
+    mask-image: linear-gradient(to bottom, #000 76%, transparent 100%);
+    filter: drop-shadow(0 6px 14px rgba(49, 32, 16, 0.14));
   }
   .letter-illus {
-    margin: 16px auto 0;
-    width: 144px;
-    border-radius: 20px;
-    background: #ffffff;
-    padding: 8px;
-    border: 1px solid var(--border);
-    box-shadow: 0 6px 16px rgba(49, 32, 16, 0.06);
+    margin: 14px auto 0;
+    width: 132px;
   }
   .letter-illus img {
     width: 100%;
     height: auto;
     display: block;
+    filter: drop-shadow(0 4px 10px rgba(49, 32, 16, 0.12));
   }
 </style>
 </head>
@@ -809,7 +801,7 @@
 
       <h1><span class="red">예수님 생일</span> <span class="green">카페</span></h1>
       <p class="hero-sub">예수님의 생일을 함께 축하해요 ♥</p>
-      <div class="hero-illus-wrap"><img src="jesus-hero.jpg" alt="산타 모자를 쓰신 예수님"></div>
+      <div class="hero-illus-wrap"><img src="jesus-hero.png" alt="산타 모자를 쓰신 예수님"></div>
       <div class="dday-pill" id="ddayPill">🎄 오픈 준비 중</div>
 
       <div class="info-grid">
@@ -866,7 +858,7 @@
         문을 여는 날 오셔서 자리를 함께해 주시면<br>
         큰 기쁨이 되겠습니다.
       </div>
-      <div class="letter-illus"><img src="jesus-cute.jpg" alt="반갑게 인사하는 산타 모자 예수님"></div>
+      <div class="letter-illus"><img src="jesus-cute.png" alt="반갑게 인사하는 산타 모자 예수님"></div>
     </section>
 
     <!-- December 2026 Calendar -->
