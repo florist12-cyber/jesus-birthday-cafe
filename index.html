@@ -1,0 +1,1312 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>예수님 생일 카페 · 카페쉼</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="🎄 Merry Christmas · 예수님 생일 카페">
+<meta property="og:description" content="2026.12.12(토)~24(목) AM 11:00~PM 8:00 · 카페쉼(영신교회 1층) · 주말 작은 음악회도 함께 열려요!">
+<meta property="og:url" content="https://florist12-cyber.github.io/jesus-birthday-cafe/">
+<meta property="og:image" content="https://florist12-cyber.github.io/jesus-birthday-cafe/og.png">
+<meta property="og:image:width" content="1080">
+<meta property="og:image:height" content="1350">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="🎄 Merry Christmas · 예수님 생일 카페">
+<meta name="twitter:description" content="2026.12.12(토)~24(목) AM 11:00~PM 8:00 · 카페쉼(영신교회 1층) · 주말 작은 음악회도 함께 열려요!">
+<meta name="twitter:image" content="https://florist12-cyber.github.io/jesus-birthday-cafe/og.png">
+<style>
+  :root {
+    --bg: #fdf8ef;
+    --bg-elevated: #fffdf8;
+    --bg-parchment: #f6ebd4;
+    --bg-pine: #1e4d38;
+    --bg-pine-soft: #eaf3ed;
+    --ink: #2b2118;
+    --ink-muted: #6e5d4f;
+    --red: #c6362f;
+    --red-soft: #fdecea;
+    --green: #225d42;
+    --gold: #c99132;
+    --gold-soft: #fbf3de;
+    --border: rgba(94, 68, 42, 0.14);
+    --shadow: 0 10px 28px rgba(49, 32, 16, 0.08);
+    --radius: 20px;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #171411;
+      --bg-elevated: #221d18;
+      --bg-parchment: #2b231b;
+      --bg-pine: #193e2d;
+      --bg-pine-soft: #1d2f26;
+      --ink: #f6efe4;
+      --ink-muted: #bfb1a0;
+      --red: #e45b54;
+      --red-soft: #3a201e;
+      --green: #4fb082;
+      --gold: #e5b357;
+      --gold-soft: #332919;
+      --border: rgba(255, 236, 210, 0.12);
+      --shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+    }
+  }
+
+  * {
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Pretendard", -apple-system, BlinkMacSystemFont, sans-serif;
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+
+  body {
+    padding-bottom: calc(36px + env(safe-area-inset-bottom));
+  }
+
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 16px 16px 24px;
+  }
+
+  /* Snowflakes subtle layer */
+  .snow-wrap {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 0;
+  }
+  .flake {
+    position: absolute;
+    top: -16px;
+    color: var(--gold);
+    opacity: 0.32;
+    font-size: 14px;
+    animation: fall linear infinite;
+  }
+  @keyframes fall {
+    to {
+      transform: translateY(105vh) rotate(240deg);
+    }
+  }
+
+  main {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  /* Hero */
+  .hero {
+    position: relative;
+    background: linear-gradient(160deg, var(--bg-parchment) 0%, var(--bg-elevated) 100%);
+    border: 1.5px solid var(--border);
+    border-radius: 26px;
+    padding: 26px 20px 24px;
+    text-align: center;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+  }
+
+  .hero-garland {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 6px;
+  }
+
+  .merry {
+    font-family: "Hahmlet", serif;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: var(--red);
+  }
+
+  .hero h1 {
+    margin: 4px 0 8px;
+    font-family: "Jua", "Pretendard", sans-serif;
+    font-size: clamp(32px, 8vw, 44px);
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+  }
+  .hero h1 .red { color: var(--red); }
+  .hero h1 .green { color: var(--green); }
+
+  .hero-sub {
+    margin: 0 0 14px;
+    font-family: "Gaegu", "Pretendard", sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--ink-muted);
+  }
+
+  .dday-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: var(--red);
+    color: #fff;
+    font-weight: 700;
+    font-size: 13px;
+    padding: 6px 14px;
+    border-radius: 999px;
+    margin-bottom: 16px;
+    box-shadow: 0 4px 12px rgba(198, 54, 47, 0.25);
+  }
+
+  .info-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    text-align: left;
+    margin-top: 8px;
+  }
+
+  @media (min-width: 560px) {
+    .info-grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+
+  .info-chip {
+    background: var(--bg-elevated);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 12px 14px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+  }
+  .info-chip .ico {
+    font-size: 20px;
+    flex-shrink: 0;
+  }
+  .info-chip .lbl {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--ink-muted);
+    display: block;
+  }
+  .info-chip .val {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--ink);
+    word-break: keep-all;
+  }
+
+  .concert-banner {
+    margin-top: 14px;
+    background: linear-gradient(135deg, #b82924 0%, #9b1f1b 100%);
+    color: #fff;
+    border-radius: 18px;
+    padding: 14px 16px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(184, 41, 36, 0.28);
+    border: 1px solid rgba(255, 224, 166, 0.45);
+  }
+  .concert-banner-title {
+    font-family: "Jua", "Pretendard", sans-serif;
+    font-size: 18px;
+    letter-spacing: 0.01em;
+    margin-bottom: 4px;
+  }
+  .concert-banner-days {
+    font-size: 13px;
+    font-weight: 700;
+    color: #ffe8b8;
+    margin-bottom: 10px;
+  }
+  .inst-pills {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+  }
+  .inst-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px;
+  }
+  .inst-pill {
+    background: rgba(255, 255, 255, 0.16);
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    color: #fff;
+    font-size: 12.5px;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 999px;
+  }
+
+  /* Concert spotlight card */
+  .concert-card {
+    background: linear-gradient(145deg, var(--gold-soft) 0%, var(--bg-elevated) 100%);
+    border: 1.5px solid rgba(201, 145, 50, 0.45);
+    border-radius: var(--radius);
+    padding: 20px 18px;
+    box-shadow: var(--shadow);
+  }
+  .concert-card-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+  }
+  .concert-card-head h2 {
+    margin: 0;
+    font-family: "Jua", "Pretendard", sans-serif;
+    font-size: 22px;
+    color: var(--red);
+  }
+  .concert-day-badge {
+    background: var(--red);
+    color: #fff;
+    font-size: 12.5px;
+    font-weight: 800;
+    padding: 5px 12px;
+    border-radius: 999px;
+  }
+  .concert-desc {
+    font-size: 14px;
+    color: var(--ink);
+    margin: 0 0 12px;
+  }
+  .inst-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+  }
+  .inst-box {
+    background: var(--bg-elevated);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 10px 8px;
+    text-align: center;
+  }
+  .inst-box .emoji {
+    font-size: 20px;
+    display: block;
+    margin-bottom: 2px;
+  }
+  .inst-box .name {
+    font-size: 13px;
+    font-weight: 800;
+    color: var(--ink);
+  }
+  .concert-dates-row {
+    margin-top: 12px;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--ink-muted);
+    text-align: center;
+  }
+
+  /* Section card */
+  .card {
+    background: var(--bg-elevated);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 20px 18px;
+    box-shadow: var(--shadow);
+  }
+
+  .sec-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+  .sec-head h2 {
+    margin: 0;
+    font-family: "Jua", "Pretendard", sans-serif;
+    font-size: 22px;
+    color: var(--ink);
+  }
+  .sec-head .hint {
+    font-size: 12px;
+    color: var(--ink-muted);
+    font-weight: 600;
+  }
+
+  /* Parchment letter */
+  .letter {
+    background: var(--bg-parchment);
+    border: 1.5px dashed rgba(180, 125, 58, 0.38);
+    border-radius: 20px;
+    padding: 22px 20px;
+    text-align: center;
+    font-family: "Hahmlet", serif;
+    font-size: 15.5px;
+    line-height: 1.85;
+  }
+  .letter .lead {
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 10px;
+  }
+  .letter .lead strong {
+    color: var(--red);
+  }
+  .letter hr {
+    border: 0;
+    border-top: 1px solid rgba(180, 125, 58, 0.3);
+    margin: 14px auto;
+    width: 60%;
+  }
+
+  /* December calendar */
+  .cal-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 6px;
+    text-align: center;
+    font-size: 13px;
+  }
+  .cal-dow {
+    font-weight: 700;
+    font-size: 12px;
+    color: var(--ink-muted);
+    padding-bottom: 4px;
+  }
+  .cal-dow.sun { color: var(--red); }
+  .cal-dow.sat { color: var(--green); }
+  .cal-day {
+    border-radius: 12px;
+    padding: 8px 2px;
+    font-weight: 600;
+    position: relative;
+    background: transparent;
+  }
+  .cal-day.empty { visibility: hidden; }
+  .cal-day.open {
+    background: var(--bg-pine-soft);
+    color: var(--green);
+    font-weight: 800;
+    border: 1px solid rgba(34, 93, 66, 0.2);
+  }
+  .cal-day.concert {
+    background: var(--gold-soft);
+    color: #966311;
+    border: 1px solid rgba(201, 145, 50, 0.4);
+  }
+  @media (prefers-color-scheme: dark) {
+    .cal-day.concert { color: var(--gold); }
+  }
+  .cal-day.xmas {
+    background: var(--red);
+    color: #fff;
+    font-weight: 800;
+  }
+  .cal-day .tag {
+    display: block;
+    font-size: 9.5px;
+    line-height: 1.1;
+    margin-top: 2px;
+  }
+  .cal-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 12px;
+    font-size: 12px;
+    color: var(--ink-muted);
+  }
+  .dot {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 3px;
+    margin-right: 4px;
+    vertical-align: middle;
+  }
+
+  /* Program cards */
+  .prog-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  @media (min-width: 560px) {
+    .prog-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  .prog-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 14px;
+    border-radius: 16px;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    cursor: pointer;
+    transition: transform 0.14s ease, border-color 0.14s ease;
+    text-align: left;
+    width: 100%;
+    color: inherit;
+    font: inherit;
+  }
+  .prog-item:active { transform: scale(0.98); }
+  .prog-item.interactive {
+    border-color: rgba(198, 54, 47, 0.35);
+    background: var(--red-soft);
+  }
+  .prog-num {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: var(--red);
+    color: #fff;
+    font-size: 12px;
+    font-weight: 800;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+  .prog-item:nth-child(even) .prog-num {
+    background: var(--green);
+  }
+  .prog-ico {
+    font-size: 24px;
+    flex-shrink: 0;
+  }
+  .prog-title {
+    font-weight: 800;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  .prog-badge {
+    font-size: 10.5px;
+    font-weight: 700;
+    padding: 2px 7px;
+    border-radius: 999px;
+    background: var(--red);
+    color: #fff;
+  }
+  .prog-desc {
+    font-size: 12.5px;
+    color: var(--ink-muted);
+    margin-top: 2px;
+  }
+
+  /* Perks */
+  .perks-box {
+    background: var(--bg-pine-soft);
+    border: 1.5px solid rgba(34, 93, 66, 0.28);
+    border-radius: 20px;
+    padding: 18px;
+  }
+  .perks-title {
+    text-align: center;
+    font-family: "Jua", sans-serif;
+    font-size: 20px;
+    color: var(--green);
+    margin: 0 0 12px;
+  }
+  .perk-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .perk-row {
+    background: var(--bg-elevated);
+    border-radius: 14px;
+    padding: 11px 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid var(--border);
+  }
+  .perk-who {
+    font-weight: 800;
+    font-size: 14.5px;
+    color: var(--ink);
+  }
+  .perk-benefit {
+    font-weight: 700;
+    font-size: 13.5px;
+    color: var(--red);
+    text-align: right;
+  }
+
+  /* Interactive Drawer / Panels */
+  .panel {
+    margin-top: 12px;
+    padding: 16px;
+    border-radius: 16px;
+    background: var(--bg);
+    border: 1.5px solid var(--border);
+    display: none;
+  }
+  .panel.open { display: block; }
+
+  .btn {
+    border: 0;
+    border-radius: 12px;
+    padding: 11px 16px;
+    font: inherit;
+    font-weight: 700;
+    font-size: 14px;
+    cursor: pointer;
+    transition: transform 0.12s ease, opacity 0.12s ease;
+  }
+  .btn:active { transform: scale(0.97); }
+  .btn-primary {
+    background: var(--red);
+    color: #fff;
+  }
+  .btn-green {
+    background: var(--green);
+    color: #fff;
+  }
+  .btn-ghost {
+    background: var(--bg-parchment);
+    color: var(--ink);
+  }
+
+  /* Quiz */
+  .quiz-q { font-weight: 800; font-size: 15px; margin-bottom: 10px; }
+  .quiz-opts { display: flex; flex-direction: column; gap: 8px; }
+  .quiz-opt {
+    text-align: left;
+    padding: 10px 12px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    background: var(--bg-elevated);
+    color: var(--ink);
+    font: inherit;
+    font-size: 14px;
+    cursor: pointer;
+  }
+  .quiz-opt.right { background: var(--bg-pine-soft); border-color: var(--green); font-weight: 700; }
+  .quiz-opt.wrong { background: var(--red-soft); border-color: var(--red); }
+
+  /* Gacha */
+  .gacha-stage {
+    text-align: center;
+    padding: 10px 0 4px;
+  }
+  .gacha-orb {
+    width: 84px;
+    height: 84px;
+    margin: 0 auto 12px;
+    border-radius: 50%;
+    background: linear-gradient(145deg, #f3534a 0%, #c6362f 50%, #fff 50%, #f1e6d2 100%);
+    border: 3px solid var(--ink);
+    display: grid;
+    place-items: center;
+    font-size: 28px;
+    box-shadow: 0 8px 18px rgba(0,0,0,0.12);
+  }
+  .gacha-orb.spin {
+    animation: shake 0.55s ease;
+  }
+  @keyframes shake {
+    0%, 100% { transform: rotate(0deg) scale(1); }
+    25% { transform: rotate(-16deg) scale(1.06); }
+    50% { transform: rotate(16deg) scale(1.08); }
+    75% { transform: rotate(-10deg) scale(1.04); }
+  }
+  .gacha-result {
+    font-weight: 800;
+    font-size: 16px;
+    color: var(--green);
+    min-height: 26px;
+    margin-bottom: 10px;
+  }
+
+  /* Forms (RSVP & Guestbook) */
+  .field {
+    width: 100%;
+    padding: 11px 13px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    color: var(--ink);
+    font: inherit;
+    font-size: 14px;
+  }
+  .day-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 10px 0 12px;
+  }
+  .day-chip {
+    padding: 7px 11px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    color: var(--ink);
+    font: inherit;
+    font-size: 12.5px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .day-chip.active {
+    background: var(--green);
+    color: #fff;
+    border-color: var(--green);
+  }
+  .rsvp-summary {
+    margin-top: 12px;
+    font-size: 13px;
+    color: var(--ink-muted);
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .rsvp-item {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 8px 11px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+  }
+
+  .wish-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 14px;
+  }
+  .wish-card {
+    background: var(--bg-parchment);
+    border-radius: 14px;
+    padding: 12px 14px;
+    border: 1px solid var(--border);
+  }
+  .wish-top {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: var(--ink-muted);
+    font-weight: 700;
+    margin-bottom: 4px;
+  }
+  .wish-msg {
+    font-size: 14px;
+    white-space: pre-wrap;
+    word-break: break-word;
+  }
+
+  /* Map & Links */
+  .map-box {
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    margin: 10px 0;
+    background: var(--bg);
+  }
+  .map-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--green);
+    font-weight: 700;
+    font-size: 14px;
+    text-decoration: none;
+  }
+
+  .footer {
+    text-align: center;
+    padding: 12px 8px 4px;
+    font-family: "Gaegu", "Pretendard", sans-serif;
+    font-size: 19px;
+    font-weight: 700;
+    color: var(--red);
+  }
+  .verse {
+    text-align: center;
+    font-family: "Hahmlet", serif;
+    font-size: 12.5px;
+    color: var(--ink-muted);
+    margin-top: 4px;
+  }
+</style>
+</head>
+<body>
+<div class="snow-wrap" id="snow" aria-hidden="true"></div>
+
+<div class="wrap">
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-garland">
+        <svg width="26" height="20" viewBox="0 0 26 20" aria-hidden="true">
+          <path d="M13 10 C8 2, 2 5, 4 12 C8 14, 11 12, 13 10 Z" fill="#225d42"/>
+          <path d="M13 10 C18 2, 24 5, 22 12 C18 14, 15 12, 13 10 Z" fill="#2b7352"/>
+          <circle cx="11" cy="11" r="2.3" fill="#c6362f"/>
+          <circle cx="15" cy="11.5" r="2.3" fill="#c6362f"/>
+          <circle cx="13" cy="8.5" r="2.2" fill="#e0463f"/>
+        </svg>
+        <span class="merry">Merry Christmas</span>
+        <svg width="26" height="20" viewBox="0 0 26 20" aria-hidden="true">
+          <path d="M13 10 C8 2, 2 5, 4 12 C8 14, 11 12, 13 10 Z" fill="#225d42"/>
+          <path d="M13 10 C18 2, 24 5, 22 12 C18 14, 15 12, 13 10 Z" fill="#2b7352"/>
+          <circle cx="11" cy="11" r="2.3" fill="#c6362f"/>
+          <circle cx="15" cy="11.5" r="2.3" fill="#c6362f"/>
+          <circle cx="13" cy="8.5" r="2.2" fill="#e0463f"/>
+        </svg>
+      </div>
+
+      <h1><span class="red">예수님 생일</span> <span class="green">카페</span></h1>
+      <p class="hero-sub">예수님의 생일을 함께 축하해요 ♥</p>
+      <div class="dday-pill" id="ddayPill">🎄 오픈 준비 중</div>
+
+      <div class="info-grid">
+        <div class="info-chip">
+          <span class="ico">📅</span>
+          <div>
+            <span class="lbl">운영 기간</span>
+            <span class="val">2026.12.12(토)~24(목)</span>
+          </div>
+        </div>
+        <div class="info-chip">
+          <span class="ico">🕚</span>
+          <div>
+            <span class="lbl">운영 시간</span>
+            <span class="val">AM 11:00 ~ PM 8:00</span>
+          </div>
+        </div>
+        <div class="info-chip">
+          <span class="ico">📍</span>
+          <div>
+            <span class="lbl">장소</span>
+            <span class="val">카페쉼 (영신교회 1층)</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="concert-banner">
+        <div class="concert-banner-title">🎵 주말 작은 음악회 (금 · 토) 🎵</div>
+        <div class="concert-banner-days">12/12(토) · 12/18(금) · 12/19(토)</div>
+        <div class="inst-pills">
+          <div class="inst-row">
+            <span class="inst-pill">바이올린</span>
+            <span class="inst-pill">첼로</span>
+            <span class="inst-pill">클라리넷</span>
+            <span class="inst-pill">플룻</span>
+          </div>
+          <div class="inst-row">
+            <span class="inst-pill">피아노</span>
+            <span class="inst-pill">대금</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Letter -->
+    <section class="letter">
+      <div class="lead">크리스마스의 주인공은 바로, <strong>예수님</strong>이십니다!</div>
+      <div>
+        예수님의 생일을 기억하며 행복한 카페를 준비했습니다.<br>
+        따뜻한 마음을 나누는 공간이 되었으면 합니다.
+      </div>
+      <hr>
+      <div>
+        문을 여는 날 오셔서 자리를 함께해 주시면<br>
+        큰 기쁨이 되겠습니다.
+      </div>
+    </section>
+
+    <!-- December 2026 Calendar -->
+    <section class="card">
+      <div class="sec-head">
+        <h2>📅 2026년 12월 일정</h2>
+        <span class="hint">13일간 열려요</span>
+      </div>
+      <div class="cal-grid" id="calGrid"></div>
+      <div class="cal-legend">
+        <span><i class="dot" style="background:var(--bg-pine-soft);border:1px solid var(--green)"></i>카페 운영</span>
+        <span><i class="dot" style="background:var(--gold-soft);border:1px solid var(--gold)"></i>주말 작은 음악회</span>
+        <span><i class="dot" style="background:var(--red)"></i>성탄절</span>
+      </div>
+    </section>
+
+    <!-- Programs -->
+    <section class="card">
+      <div class="sec-head">
+        <h2>🎁 카페에서 즐길 수 있는 것들</h2>
+        <span class="hint">눌러서 미리 체험해보세요</span>
+      </div>
+      <div class="prog-grid">
+        <div class="prog-item">
+          <span class="prog-num">1</span>
+          <span class="prog-ico">📷</span>
+          <div>
+            <div class="prog-title">예수님 포토존</div>
+            <div class="prog-desc">예수님과 함께 따뜻한 크리스마스 인증샷을 남겨보세요.</div>
+          </div>
+        </div>
+        <div class="prog-item">
+          <span class="prog-num">2</span>
+          <span class="prog-ico">🎁</span>
+          <div>
+            <div class="prog-title">예수님 굿즈</div>
+            <div class="prog-desc">생일 카페 기념으로 정성껏 준비한 굿즈를 만나보세요.</div>
+          </div>
+        </div>
+        <button type="button" class="prog-item interactive" id="btnGoWish">
+          <span class="prog-num">3</span>
+          <span class="prog-ico">🎵</span>
+          <div>
+            <div class="prog-title">예수님 생일 축하 한마디 <span class="prog-badge">남기기</span></div>
+            <div class="prog-desc">따뜻한 축하 메시지를 아래 방명록에 남겨주세요.</div>
+          </div>
+        </button>
+        <button type="button" class="prog-item interactive" id="btnQuiz">
+          <span class="prog-num">4</span>
+          <span class="prog-ico">🎄</span>
+          <div>
+            <div class="prog-title">크리스마스 고사 <span class="prog-badge">미리 풀기</span></div>
+            <div class="prog-desc">예수님 탄생 이야기로 가볍게 풀어보는 퀴즈!</div>
+          </div>
+        </button>
+        <button type="button" class="prog-item interactive" id="btnGacha">
+          <span class="prog-num">5</span>
+          <span class="prog-ico">🧁</span>
+          <div>
+            <div class="prog-title">뽑기 게임 <span class="prog-badge">미리 해보기</span></div>
+            <div class="prog-desc">두근두근! 오늘의 행운 뽑기 한 판 돌려보세요.</div>
+          </div>
+        </button>
+        <div class="prog-item">
+          <span class="prog-num">6</span>
+          <span class="prog-ico">☕</span>
+          <div>
+            <div class="prog-title">맛있는 음료와 디저트</div>
+            <div class="prog-desc">향긋한 커피와 달콤한 디저트로 쉬어가세요.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mini Quiz Panel -->
+      <div class="panel" id="quizPanel">
+        <div class="sec-head" style="margin-bottom:8px">
+          <strong style="font-size:15px">🎄 미리 풀어보는 크리스마스 고사</strong>
+          <span class="hint" id="quizScore">1 / 3</span>
+        </div>
+        <div class="quiz-q" id="quizQ"></div>
+        <div class="quiz-opts" id="quizOpts"></div>
+        <div id="quizFeedback" style="margin-top:10px;font-size:13px;font-weight:700"></div>
+      </div>
+
+      <!-- Mini Gacha Panel -->
+      <div class="panel" id="gachaPanel">
+        <div class="gacha-stage">
+          <div class="gacha-orb" id="gachaOrb">🎁</div>
+          <div class="gacha-result" id="gachaResult">버튼을 눌러 뽑기를 돌려보세요!</div>
+          <button type="button" class="btn btn-primary" id="spinBtn">뽑기 돌리기!</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Yeongsin Church Perks -->
+    <section class="perks-box">
+      <h2 class="perks-title">★ 영신교회 특전 ★</h2>
+      <div class="perk-list">
+        <div class="perk-row">
+          <span class="perk-who">1. 성도</span>
+          <span class="perk-benefit">음료 10% 세일 + 뽑기</span>
+        </div>
+        <div class="perk-row">
+          <span class="perk-who">2. 청년</span>
+          <span class="perk-benefit">디저트 10% 세일 + 뽑기</span>
+        </div>
+        <div class="perk-row">
+          <span class="perk-who">3. 청소년</span>
+          <span class="perk-benefit">모든 메뉴 1천원 세일 + 뽑기</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- RSVP -->
+    <section class="card">
+      <div class="sec-head">
+        <h2>🙋‍♀️ 오실 날을 알려주세요</h2>
+        <span class="hint">미리 체크하기</span>
+      </div>
+      <input type="text" class="field" id="rsvpName" placeholder="이름 또는 닉네임 (예: 민경)" maxlength="20">
+      <div class="day-chips" id="dayChips"></div>
+      <button type="button" class="btn btn-green" id="rsvpSubmit" style="width:100%">방문 예정 등록하기</button>
+      <div class="rsvp-summary" id="rsvpList"></div>
+    </section>
+
+    <!-- Guestbook -->
+    <section class="card" id="wishSection">
+      <div class="sec-head">
+        <h2>💌 예수님께 생일 축하 한마디</h2>
+        <span class="hint" id="wishCount">0개</span>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:8px">
+        <input type="text" class="field" id="wishAuthor" placeholder="보내는 분 (예: 영신교회 성도)" maxlength="20">
+        <textarea class="field" id="wishText" rows="2" placeholder="예수님 생일 축하드려요! 따뜻한 성탄절 보내세요 :)" maxlength="200"></textarea>
+        <button type="button" class="btn btn-primary" id="wishSubmit">축하 한마디 남기기</button>
+      </div>
+      <div class="wish-list" id="wishList"></div>
+    </section>
+
+    <!-- Directions -->
+    <section class="card">
+      <div class="sec-head">
+        <h2>📍 오시는 길</h2>
+        <span class="hint">영신교회 1층</span>
+      </div>
+      <div style="font-weight:800;font-size:16px">카페쉼 (영신교회 1층)</div>
+      <div style="font-size:14px;color:var(--ink-muted);margin:2px 0 12px">서울 양천구 목동로19길 28</div>
+      <div style="display:flex;flex-wrap:wrap;gap:8px">
+        <a class="btn btn-green" style="text-decoration:none;flex:1;text-align:center" href="http://place.map.kakao.com/1998443861" target="_blank" rel="noopener">🗺️ 카카오맵 열기</a>
+        <a class="btn btn-ghost" style="text-decoration:none;flex:1;text-align:center" href="https://maps.google.com/?cid=13491166960162571236&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" target="_blank" rel="noopener">📍 구글 지도 열기</a>
+      </div>
+      <button type="button" class="btn btn-ghost" id="copyAddrBtn" style="width:100%;margin-top:8px">📋 주소 복사하기 (서울 양천구 목동로19길 28)</button>
+    </section>
+
+    <section class="card" style="text-align:center">
+      <div style="font-weight:800;font-size:15px;margin-bottom:8px">💌 함께 오고 싶은 친구에게 초대장 보내기</div>
+      <button type="button" class="btn btn-primary" id="sharePageBtn" style="width:100%">초대장 링크 공유하기</button>
+      <div id="shareMsg" style="font-size:12.5px;color:var(--green);font-weight:700;margin-top:6px"></div>
+    </section>
+
+    <div class="footer">
+      예수님의 탄생을 축하하며 함께하는 따뜻한 시간 되세요! ♡
+    </div>
+    <div class="verse">오늘 다윗의 동네에 너희를 위하여 구주가 나셨으니 곧 그리스도 주시니라</div>
+  </main>
+</div>
+
+<script>
+(function() {
+  // Snowflakes
+  const snowEl = document.getElementById("snow");
+  for (let i = 0; i < 16; i++) {
+    const f = document.createElement("div");
+    f.className = "flake";
+    f.textContent = i % 2 === 0 ? "❄" : "✦";
+    f.style.left = ((i * 6.3) % 98) + "vw";
+    f.style.animationDuration = (9 + (i % 6) * 2.2) + "s";
+    f.style.animationDelay = (-i * 1.1) + "s";
+    snowEl.appendChild(f);
+  }
+
+  // D-day
+  const pill = document.getElementById("ddayPill");
+  const now = new Date();
+  const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  const openDay = new Date(2026, 11, 12);
+  const closeDay = new Date(2026, 11, 24);
+  const diffOpen = Math.round((openDay - today) / 86400000);
+  if (diffOpen > 0) {
+    pill.textContent = "🎄 오픈까지 D-" + diffOpen + " (12월 12일)";
+  } else if (today <= closeDay) {
+    pill.textContent = "☕ 지금 카페쉼에서 열려 있어요!";
+  } else {
+    pill.textContent = "♥ 함께해 주셔서 감사합니다";
+  }
+
+  // December 2026 calendar (Dec 1, 2026 is Tuesday -> index 2)
+  const calGrid = document.getElementById("calGrid");
+  const dows = ["일", "월", "화", "수", "목", "금", "토"];
+  dows.forEach((d, idx) => {
+    const el = document.createElement("div");
+    el.className = "cal-dow" + (idx === 0 ? " sun" : idx === 6 ? " sat" : "");
+    el.textContent = d;
+    calGrid.appendChild(el);
+  });
+  for (let i = 0; i < 2; i++) {
+    const empty = document.createElement("div");
+    empty.className = "cal-day empty";
+    calGrid.appendChild(empty);
+  }
+  const concertDays = new Set([12, 18, 19]);
+  for (let day = 1; day <= 31; day++) {
+    const el = document.createElement("div");
+    el.className = "cal-day";
+    const num = document.createElement("span");
+    num.textContent = String(day);
+    el.appendChild(num);
+
+    if (day >= 12 && day <= 24) {
+      el.classList.add("open");
+      if (concertDays.has(day)) {
+        el.classList.add("concert");
+        const t = document.createElement("span");
+        t.className = "tag";
+        t.textContent = "음악회";
+        el.appendChild(t);
+      } else {
+        const t = document.createElement("span");
+        t.className = "tag";
+        t.textContent = "오픈";
+        el.appendChild(t);
+      }
+    } else if (day === 25) {
+      el.classList.add("xmas");
+      const t = document.createElement("span");
+      t.className = "tag";
+      t.textContent = "성탄절";
+      el.appendChild(t);
+    }
+    calGrid.appendChild(el);
+  }
+
+  // Quiz
+  const quizData = [
+    {
+      q: "Q1. 예수님께서 태어나신 곳은 어디일까요?",
+      opts: ["나사렛", "베들레헴", "예루살렘"],
+      ans: 1,
+      note: "정답! 베들레헴의 작은 구유에서 태어나셨어요."
+    },
+    {
+      q: "Q2. 동방박사들이 아기 예수님께 드린 세 가지 예물이 아닌 것은?",
+      opts: ["황금", "유향", "은잔"],
+      ans: 2,
+      note: "정답! 황금, 유향, 몰약을 드렸어요."
+    },
+    {
+      q: "Q3. 영신교회 예수님 생일 카페가 열리는 곳의 이름은?",
+      opts: ["카페쉼", "카페온", "카페별"],
+      ans: 0,
+      note: "정답! 영신교회 1층 카페쉼에서 만나요 :)"
+    }
+  ];
+  let qIdx = 0;
+  let score = 0;
+  const quizPanel = document.getElementById("quizPanel");
+  const gachaPanel = document.getElementById("gachaPanel");
+
+  function renderQuiz() {
+    const item = quizData[qIdx];
+    document.getElementById("quizScore").textContent = (qIdx + 1) + " / " + quizData.length;
+    document.getElementById("quizQ").textContent = item.q;
+    document.getElementById("quizFeedback").textContent = "";
+    const optsEl = document.getElementById("quizOpts");
+    optsEl.textContent = "";
+    item.opts.forEach((txt, i) => {
+      const b = document.createElement("button");
+      b.type = "button";
+      b.className = "quiz-opt";
+      b.textContent = txt;
+      b.addEventListener("click", () => {
+        if (optsEl.dataset.locked === "1") return;
+        optsEl.dataset.locked = "1";
+        if (i === item.ans) {
+          b.classList.add("right");
+          score++;
+          document.getElementById("quizFeedback").textContent = item.note;
+        } else {
+          b.classList.add("wrong");
+          optsEl.children[item.ans].classList.add("right");
+          document.getElementById("quizFeedback").textContent = "아쉬워요! " + item.note;
+        }
+        setTimeout(() => {
+          optsEl.dataset.locked = "0";
+          if (qIdx + 1 < quizData.length) {
+            qIdx++;
+            renderQuiz();
+          } else {
+            document.getElementById("quizQ").textContent = "크리스마스 고사 완료! (" + score + " / " + quizData.length + "점)";
+            optsEl.textContent = "";
+            const retry = document.createElement("button");
+            retry.type = "button";
+            retry.className = "btn btn-ghost";
+            retry.textContent = "다시 풀어보기";
+            retry.addEventListener("click", () => {
+              qIdx = 0;
+              score = 0;
+              renderQuiz();
+            });
+            optsEl.appendChild(retry);
+          }
+        }, 1200);
+      });
+      optsEl.appendChild(b);
+    });
+  }
+
+  document.getElementById("btnQuiz").addEventListener("click", () => {
+    gachaPanel.classList.remove("open");
+    quizPanel.classList.toggle("open");
+    if (quizPanel.classList.contains("open")) renderQuiz();
+  });
+
+  document.getElementById("btnGoWish").addEventListener("click", () => {
+    document.getElementById("wishSection").scrollIntoView({ behavior: "smooth" });
+  });
+
+  // Gacha
+  const prizes = [
+    "☕ 따뜻한 아메리카노 한 잔의 축복!",
+    "🧁 달콤한 크리스마스 디저트 행운!",
+    "🎁 예수님 굿즈 뽑기 당첨 기원!",
+    "🎵 주말 작은 음악회 앞자리 행운!",
+    "💌 오늘 만나는 분께 따뜻한 인사 전하기!"
+  ];
+  document.getElementById("btnGacha").addEventListener("click", () => {
+    quizPanel.classList.remove("open");
+    gachaPanel.classList.toggle("open");
+  });
+  document.getElementById("spinBtn").addEventListener("click", () => {
+    const orb = document.getElementById("gachaOrb");
+    const res = document.getElementById("gachaResult");
+    orb.classList.remove("spin");
+    void orb.offsetWidth;
+    orb.classList.add("spin");
+    res.textContent = "두근두근...";
+    setTimeout(() => {
+      const pick = prizes[Math.floor(Math.random() * prizes.length)];
+      res.textContent = pick;
+    }, 520);
+  });
+
+  // RSVP (per-item localStorage keys: rsvp:<id>)
+  const visitDays = ["12(토) 🎵", "13(일)", "14(월)", "15(화)", "16(수)", "17(목)", "18(금) 🎵", "19(토) 🎵", "20(일)", "21(월)", "22(화)", "23(수)", "24(목)"];
+  let selectedDay = "12(토) 🎵";
+  const chipsEl = document.getElementById("dayChips");
+  visitDays.forEach((d) => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "day-chip" + (d === selectedDay ? " active" : "");
+    b.textContent = d;
+    b.addEventListener("click", () => {
+      selectedDay = d;
+      Array.from(chipsEl.children).forEach((c) => c.classList.remove("active"));
+      b.classList.add("active");
+    });
+    chipsEl.appendChild(b);
+  });
+
+  function loadByPrefix(prefix) {
+    const items = [];
+    for (let i = 0; i < localStorage.length; i++) {
+      const k = localStorage.key(i);
+      if (k && k.startsWith(prefix)) {
+        try {
+          items.push(JSON.parse(localStorage.getItem(k)));
+        } catch (e) {}
+      }
+    }
+    return items.sort((a, b) => (b.ts || 0) - (a.ts || 0));
+  }
+
+  function renderRsvps() {
+    const listEl = document.getElementById("rsvpList");
+    listEl.textContent = "";
+    const items = loadByPrefix("rsvp:");
+    items.slice(0, 8).forEach((it) => {
+      const row = document.createElement("div");
+      row.className = "rsvp-item";
+      const left = document.createElement("span");
+      left.textContent = it.name || "방문자";
+      const right = document.createElement("strong");
+      right.textContent = "12월 " + it.day;
+      row.appendChild(left);
+      row.appendChild(right);
+      listEl.appendChild(row);
+    });
+  }
+
+  document.getElementById("rsvpSubmit").addEventListener("click", () => {
+    const nameInput = document.getElementById("rsvpName");
+    const name = nameInput.value.trim() || "익명의 방문자";
+    const key = "rsvp:" + Date.now() + "-" + Math.random().toString(36).slice(2, 6);
+    localStorage.setItem(key, JSON.stringify({ name, day: selectedDay, ts: Date.now() }));
+    nameInput.value = "";
+    renderRsvps();
+  });
+  renderRsvps();
+
+  // Guestbook (per-item localStorage keys: wish:<id>)
+  const defaultWishes = [
+    { author: "카페쉼 준비팀", msg: "예수님의 생일을 함께 축하하러 편하게 놀러 오세요 ♥", ts: 0 }
+  ];
+
+  function renderWishes() {
+    const listEl = document.getElementById("wishList");
+    listEl.textContent = "";
+    const saved = loadByPrefix("wish:");
+    const all = saved.concat(defaultWishes);
+    document.getElementById("wishCount").textContent = all.length + "개";
+    all.forEach((w) => {
+      const card = document.createElement("div");
+      card.className = "wish-card";
+      const top = document.createElement("div");
+      top.className = "wish-top";
+      const who = document.createElement("span");
+      who.textContent = w.author || "방문자";
+      top.appendChild(who);
+      const body = document.createElement("div");
+      body.className = "wish-msg";
+      body.textContent = w.msg || "";
+      card.appendChild(top);
+      card.appendChild(body);
+      listEl.appendChild(card);
+    });
+  }
+
+  document.getElementById("wishSubmit").addEventListener("click", () => {
+    const authorEl = document.getElementById("wishAuthor");
+    const textEl = document.getElementById("wishText");
+    const msg = textEl.value.trim();
+    if (!msg) return;
+    const author = authorEl.value.trim() || "익명";
+    const key = "wish:" + Date.now() + "-" + Math.random().toString(36).slice(2, 6);
+    localStorage.setItem(key, JSON.stringify({ author, msg, ts: Date.now() }));
+    textEl.value = "";
+    renderWishes();
+  });
+  renderWishes();
+  document.getElementById("copyAddrBtn").addEventListener("click", () => {
+    const addr = "서울 양천구 목동로19길 28";
+    if (navigator.clipboard) {
+      navigator.clipboard.writeText(addr).then(() => {
+        document.getElementById("copyAddrBtn").textContent = "✅ 주소가 복사되었어요!";
+      });
+    }
+  });
+
+  document.getElementById("sharePageBtn").addEventListener("click", () => {
+    const shareData = {
+      title: "🎄 예수님 생일 카페 · 카페쉼",
+      text: "2026.12.12(토)~24(목) 영신교회 1층 카페쉼에서 예수님의 생일을 함께 축하해요!",
+      url: window.location.href
+    };
+    const msgEl = document.getElementById("shareMsg");
+    if (navigator.share) {
+      navigator.share(shareData).catch(() => {});
+    } else if (navigator.clipboard) {
+      navigator.clipboard.writeText(window.location.href).then(() => {
+        msgEl.textContent = "초대장 주소가 복사되었어요! 카톡이나 인스타에 붙여넣어 보세요.";
+      });
+    }
+  });
+})();
+</script>
+</body>
+</html>
