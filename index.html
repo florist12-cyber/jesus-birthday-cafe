@@ -232,15 +232,17 @@
   }
   .concert-banner-title {
     font-family: "Jua", "Pretendard", sans-serif;
-    font-size: 18px;
+    font-size: clamp(14px, 4.1vw, 18px);
     letter-spacing: 0.01em;
     margin-bottom: 4px;
+    white-space: nowrap;
   }
   .concert-banner-days {
-    font-size: 13px;
+    font-size: clamp(11.5px, 3.3vw, 13.5px);
     font-weight: 700;
     color: #ffe8b8;
     margin-bottom: 10px;
+    white-space: nowrap;
   }
   .inst-pills {
     display: flex;
@@ -250,18 +252,19 @@
   }
   .inst-row {
     display: flex;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
     justify-content: center;
-    gap: 6px;
+    gap: 5px;
   }
   .inst-pill {
     background: rgba(255, 255, 255, 0.16);
     border: 1px solid rgba(255, 255, 255, 0.28);
     color: #fff;
-    font-size: 12.5px;
+    font-size: clamp(11px, 3vw, 12.5px);
     font-weight: 700;
-    padding: 4px 10px;
+    padding: 4px 8px;
     border-radius: 999px;
+    white-space: nowrap;
   }
 
   /* Concert spotlight card */
@@ -362,16 +365,18 @@
     background: var(--bg-parchment);
     border: 1.5px dashed rgba(180, 125, 58, 0.38);
     border-radius: 20px;
-    padding: 22px 20px;
+    padding: 22px 18px;
     text-align: center;
     font-family: "Hahmlet", serif;
-    font-size: 15.5px;
+    font-size: 15px;
     line-height: 1.85;
+    word-break: keep-all;
   }
   .letter .lead {
-    font-size: 17px;
+    font-size: clamp(15px, 4.2vw, 17px);
     font-weight: 700;
     margin-bottom: 10px;
+    word-break: keep-all;
   }
   .letter .lead strong {
     color: var(--red);
